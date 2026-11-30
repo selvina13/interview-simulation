@@ -114,6 +114,55 @@ Log ini menyimpan seluruh hasil simulasi interview **HR / Behavioral (STAR metho
 
 ---
 
+## Sesi #2 — 2026-11-30 (Bank Jawaban Inti: "Ceritakan tentang diri Anda")
+- **Perusahaan / Posisi Target:** DBC Group (Djabesmen Co.) — Management Trainee - Supply Chain Management *(fleksibel untuk HR interview Operations/SCM/MT)*
+- **Referensi Profil Perusahaan:** `context/companies/dbc_group.md`
+- **Referensi Kandidat:** `context/profile_master.md`
+- **Bahasa:** Bahasa Indonesia (utama) + English (versi cadangan)
+- **Struktur Jawaban:** **Present → Past → Future** (Target durasi lisan: **90–120 detik**)
+
+### Pertanyaan HR
+> *"Ceritakan tentang diri Anda."* / *"Tell me about yourself."*
+
+### Draft Jawaban Terbaik — Versi Bahasa Indonesia (~90–120 detik)
+> "Selamat pagi/siang, perkenalkan saya **Selvina Ronna Ikhsani**, lulusan S1 Teknik Sistem dan Industri Institut Teknologi Sepuluh Nopember (ITS) dengan IPK **3,42** dan pemegang sertifikasi **BNSP Supply Chain Management**.
+>
+> **[Present]** Saat ini saya aktif sebagai **Operations Intern di PT Handaya Mandala Sampoerna Tbk** di Sukorejo. Di sana, saya mendukung implementasi Integrated Work Systems (IWS) melalui pilar OPEN+, menyusun lebih dari **400 dokumen OPL dan Task Instruction**, menginput **5.000+ task Maintenance Planning & Scheduling** ke **SAP PM 03**, serta menyampaikan **50+ sesi *cascade training*** bagi operator dan melakukan observasi MTBT lintas peran di lantai produksi.
+>
+> **[Past]** Sebelumnya, saya secara konsisten membangun fondasi di bidang rantai pasok, analitik, dan kepemimpinan melalui empat pengalaman magang dan peran organisasi. Di **PT Petrokimia Gresik**, saya mengerjakan riset peramalan inventori *spare-parts* berpola *lumpy* dan *erratic* menggunakan metode **Croston dan SBA**. Di **PT Pelindo Terminal Petikemas**, saya menganalisis kesiapan peralatan di **34 terminal peti kemas** menggunakan pendekatan **TOC, STPA, dan Lean**, serta menyusun WBS dan laporan eksekutif. Saya juga sempat menangani *FTE workload analysis* di **PT Siegwerk** dan koordinasi *picklist* lintas *procurement, finance*, dan *production* di **PT Mekar Armada Jaya**. Di luar magang, saya mengasah kepemimpinan dan integritas sebagai **General Treasurer I HMTI ITS** dengan mengelola perencanaan dan transparansi dana **lebih dari Rp300 juta** untuk **10 departemen**, serta sebagai **Asisten Lab Ergonomi ITS** yang membimbing **20 mahasiswa**.
+>
+> **[Future]** Rangkaian pengalaman lintas manufaktur, perencanaan inventori, dan kolaborasi lintas fungsi tersebut mendorong saya melamar jalur **Management Trainee – Supply Chain Management di DBC Group**. Saya sangat mengagumi bagaimana DBC Group melalui merek seperti Rucika, Djabesmen, Granito, dan RB SHERA telah lebih dari 50 tahun berkontribusi pada pembangunan Indonesia, sekaligus terus memodernisasi visibilitas rantai pasoknya lewat **DBO**. Nilai **Inspired to EXCEED**—terutama *Excellence*, *Empowerment*, dan *Exemplary Leadership*—sangat sejalan dengan cara kerja saya. Saya siap ditempatkan dan bertumbuh melalui proyek lintas fungsi untuk berkontribusi nyata bagi efisiensi rantai pasok DBC Group."
+
+### Draft Jawaban Terbaik — Versi English (~90–120 detik)
+> "Good morning/afternoon, my name is **Selvina Ronna Ikhsani**. I am an Industrial and Systems Engineering graduate from Institut Teknologi Sepuluh Nopember (ITS) with a **3.42 GPA** and a **BNSP Supply Chain Management** certification.
+>
+> **[Present]** Currently, I am an **Operations Intern at PT Handaya Mandala Sampoerna Tbk**, where I support Integrated Work Systems (IWS) through the OPEN+ pillar—authoring **400+ OPL and Task Instruction documents**, inputting **5,000+ Maintenance Planning & Scheduling tasks** into **SAP PM 03**, delivering **50+ operator cascade training sessions**, and conducting cross-role MTBT observations on the shop floor.
+>
+> **[Past]** Prior to this, I built a broad foundation across supply chain and operational improvement through four internships and leadership roles. At **PT Petrokimia Gresik**, I conducted spare-parts inventory forecasting research for lumpy and erratic demand using **Croston and SBA** methods. At **PT Pelindo Terminal Petikemas**, I evaluated equipment readiness across **34 container terminals** using **TOC, STPA, and Lean principles**, while also gaining hands-on experience in **FTE workload analysis** at **PT Siegwerk** and cross-functional picklist coordination at **PT Mekar Armada Jaya**. Beyond internships, I strengthened my leadership and governance skills as **General Treasurer I of HMTI ITS**, managing a budget of **over IDR 300 million** across **10 departments**, and as an **ITS Ergonomics Lab Assistant** mentoring **20 students**.
+>
+> **[Future]** These experiences strongly motivate me to join **DBC Group's Management Trainee – Supply Chain Management** program. I admire DBC Group's 50+ year leadership in building materials through trusted brands like Rucika, Djabesmen, Granito, and RB SHERA, as well as its push toward supply chain transparency through **DBO**. I strongly resonate with the **Inspired to EXCEED** values and am eager to bring my analytical rigor, shop-floor collaboration, and adaptability across placement sites to drive supply chain excellence at DBC Group."
+
+### Catatan Strategi Penyampaian
+1. **Gunakan Formula *Present → Past → Future* (90–120 Detik):**
+   - **Present (25–30 detik):** Mulai dari identitas profesional + aktivitas terkini di Sampoerna agar langsung menciptakan kesan kandidat yang aktif dan *hands-on*.
+   - **Past (40–50 detik):** Jangan membacakan CV secara kronologis kaku. Kelompokkan ke dalam **3 pilar kekuatan** yang paling dicari untuk MT SCM: *(a) Supply Chain & Forecasting* (Petrokimia, Mekar Armada Jaya), *(b) Operations & Continuous Improvement* (Pelindo 34 terminal, Siegwerk FTE), dan *(c) Leadership & Governance* (General Treasurer I HMTI Rp300 juta+ / 10 departemen, Lab Assistant ITS).
+   - **Future (25–30 detik):** Tutup dengan jembatan yang spesifik ke **DBC Group** (merek utama, dinamika rantai pasok + **DBO**, nilai **Inspired to EXCEED**, dan kesiapan rotasi/penempatan).
+2. **Gunakan 4 Angka Jangkar (*Anchor Metrics*) agar Mudah Diingat HR:**
+   - **IPK 3,42 + BNSP SCM** (kredibilitas akademik & profesional).
+   - **400+ OPL/TI, 5.000+ MPNS SAP PM 03, 50+ *cascade training*** (eksekusi & *Empowerment* di lapangan).
+   - **34 terminal peti kemas (Pelindo) & Croston/SBA (Petrokimia)** (skala analitik & ketajaman *supply chain*).
+   - **>Rp300 juta di 10 departemen (HMTI)** (integritas & *Exemplary Leadership*).
+3. **Do's & Don'ts:**
+   - **Do:** Jaga tempo bicara tenang, tunjukkan antusiasme natural saat menyebut DBC Group/MT SCM, dan gunakan kata kerja aktif (*menyusun, menganalisis, memimpin, menyampaikan*).
+   - **Do:** Jika pewawancara HR tampak ingin versi lebih singkat (~60 detik), cukup sebutkan **Sampoerna + Petrokimia + HMTI** lalu langsung masuk ke alasan memilih DBC Group.
+   - **Don't:** Hindari membacakan seluruh detail biodata pribadi (usia, alamat, hobi) kecuali ditanya; hindari terlalu banyak akronim teknis tanpa penjelasan singkat dampaknya; jangan melebihi 2 menit agar membuka ruang dialog dua arah.
+4. **Antisipasi Pertanyaan *Follow-up* HR Langsung Setelah Jawaban Ini:**
+   - *"Dari 5 pengalaman magang Anda, mana yang paling relevan dengan Supply Chain di DBC Group?"* → Fokuskan ke **Petrokimia** (*inventory forecasting* permintaan *lumpy/erratic* yang mirip pola proyek bahan bangunan) + **Sampoerna** (standardisasi, SAP PM 03, & disiplin operasional) + **Mekar Armada Jaya** (koordinasi *picklist* lintas fungsi).
+   - *"Kenapa tertarik pindah ke industri bahan bangunan (DBC Group) padahal sekarang sedang magang di FMCG (Sampoerna)?"* → Tekankan bahwa fondasi *operational excellence* (IWS/PDCA/Lean) yang dipelajari di FMCG justru sangat *transferable* untuk industri manufaktur bahan bangunan yang sedang mengakselerasi standardisasi, TPM, dan transparansi rantai pasok (seperti DBO), serta jalur **MT SCM DBC Group** memberi ruang percepatan kepemimpinan *end-to-end* di bidang yang memang menjadi fokus karier Anda.
+   - *"Apakah Anda siap ditempatkan atau dirotasi di Jakarta, Cibitung, Cikarang, Surabaya, atau Ngoro?"* → Jawab mantap "Siap", didukung bukti riwayat adaptasi lintas kota selama magang (Magelang, Gresik, Surabaya, Sukorejo).
+
+---
+
 ### Template Entri Sesi Berikutnya
 
 ```markdown
