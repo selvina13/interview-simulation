@@ -12,16 +12,16 @@ Dokumen ini menyimpan daftar posisi target, perusahaan, fokus kompetensi, serta 
 
 | No | Perusahaan | Posisi / Program | Jalur Interview | Bahasa | Status | Catatan |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | **DBC Group (Djabesmen Co.)** | **Management Trainee - Supply Chain Management** | HR, User, MT Case | Bahasa Indonesia / English | Aktif — Riset & HR Mock #1 Selesai | Profil perusahaan tersimpan di `context/companies/dbc_group.md`; log HR di `sessions/hr_mock_logs.md` |
+| 1 | **DBC Group — PT Djabesmen** | **Management Trainee - Supply Chain Management** | HR (Lolos), User (Aktif), MT Case | Bahasa Indonesia | Aktif — Tahap User Interview (PT Djabesmen) | Profil perusahaan & detail PT Djabesmen di `context/companies/dbc_group.md`; log HR di `sessions/hr_mock_logs.md` |
 
 ---
 
 ## Detail Target Roles
 
-### DBC Group (Djabesmen Co.) — Management Trainee - Supply Chain Management
-- **Tanggal Ditambahkan:** 2026-11-30
+### DBC Group (PT Djabesmen) — Management Trainee - Supply Chain Management
+- **Tanggal Ditambahkan:** 2026-11-30 *(Diperbarui 2026-12-15: Lolos HR, masuk tahap User Interview di PT Djabesmen)*
 - **Profil Perusahaan:** `context/companies/dbc_group.md`
-- **Tahap Interview:** HR / Behavioral → User / Technical SCM → Management Trainee / Business Case & Panel
+- **Tahap Interview:** ~~HR / Behavioral~~ → **User / Technical SCM (PT Djabesmen — Sedang Berlangsung)** → Panel / Offering
 - **Bahasa Interview:** Bahasa Indonesia (utama) & English (persiapan cadangan)
 - **Ringkasan Program & Kualifikasi Utama:**
   - Program pengembangan kepemimpinan intensif selama **1 tahun** melalui keterlibatan proyek langsung dan pengalaman kerja lintas fungsi bisnis di ekosistem manufaktur & distribusi bahan bangunan DBC Group (9 unit bisnis: Rucika, Djabesmen, RB SHERA/Royal Board, Granito, Superex Raya, Djabesdepo Fortuna Raya, DBO, dll.).

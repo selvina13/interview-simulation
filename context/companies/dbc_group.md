@@ -78,11 +78,29 @@ DBC Group menumbuhkan **budaya kerja profesional yang diselimuti semangat kekelu
 
 ---
 
+## 5A. Fokus Unit Bisnis Target: PT Djabesmen (Atap Fiber Semen)
+- **Sejarah & Posisi Pasar:** Berdiri sejak **1971** di Pulogadung (produksi komersial 1974), relokasi pabrik ke **Lemah Abang (Cikarang Timur, Bekasi)** pada 1997, ekspansi 7 mesin serta pendirian pabrik **PT Djabes Tunas Utama (Ngoro, Mojokerto, Jawa Timur)** pada 2005, distribusi nasional sejak 2010, dan meraih **#1 Top Brand Award kategori Atap Fiber Semen 12 tahun berturut-turut (2015–2026)**.
+- **Sertifikasi Resmi:** **SNI 2050:2015** (Lembaran Semen Bergelombang), **ISO 9001:2015** (Manajemen Mutu), dan **ISO 14001:2015** (Manajemen Lingkungan).
+- **Fasilitas Produksi & Pembagian SKU Utama:**
+  - **Head Office:** Jl. Suryopranoto No. 28, Jakarta.
+  - **Plant Lemah Abang (DLA — Jl. Raya Lemah Abang Km. 59, Cikarang Timur, Bekasi):** Memproduksi lengkap **Djabes 6** (Gelombang Besar: 150, 180, 200, 225, 250, 300 cm), **Djabes 11** (Gelombang Kecil Ekonomis: 150, 180, 210, 240, 300 cm), **Djabes 14** (Gelombang Kecil Standard: 150, 180, 210, 240, 300 cm), **Djabes Genteng**, dan **Djabes Nok** (serta pelengkap seperti **Djabeskrup**).
+  - **Plant Ngoro (PT Djabes Tunas Utama — Watesnegoro, Kec. Ngoro, Mojokerto, Jawa Timur):** Memproduksi **Djabes 6, Djabes 11, dan Djabes 14** untuk menopang pasar Jawa Timur & Indonesia Timur.
+- **Dinamika Supply Chain Spesifik PT Djabesmen:**
+  1. ***Curing Lead Time* & WIP:** Lembaran fiber semen membutuhkan proses *curing*/pematangan setelah cetak sebelum mencapai kuat lentur standar **SNI 2050:2015** dan siap dikirim, sehingga *production lead time* dan manajemen WIP sangat menentukan ketersediaan stok.
+  2. **Produk *Bulky*, Berat, & *Fragile* (*Breakage Risk*):** Rentan retak/pecah pada sudut dan gelombang selama *stacking* gudang, *forklift/material handling*, pemuatan truk, dan bongkar muat jarak jauh.
+  3. **Kompleksitas SKU Ukuran & Konsolidasi Aksesoris:** 16+ variasi panjang utama (150–300 cm) ditambah *Djabes Genteng* & *Djabes Nok* (diproduksi di Lemah Abang) membutuhkan segmentasi *fast-moving vs lumpy/slow-moving* serta sinkronisasi stok pelengkap antar-plant/depo.
+  4. **Musiman & Proyek:** Lonjakan permintaan pada musim hujan serta permintaan proyek beragam (perumahan, pergudangan, pabrik, SPBU, peternakan/sarang burung walet, kafe, tempat wisata, hingga ekspor).
+  5. **Keberlanjutan Pasokan Bahan Baku & Keandalan Mesin:** Menjaga pasokan semen, serat/fiber, dan aditif serta meminimalkan *breakdown* mesin cetak agar jadwal produksi tetap terpenuhi.
+
+---
+
 ## 6. Sumber Referensi
 - PT Wahana Duta Jaya Rucika — Tentang Kami (Visi, Misi, Nilai Perusahaan, Sertifikasi TPM/ISO/SNI/SMK3): https://www.rucika.co.id/tentang-kami/
 - PT Djabesmen — Tentang Kami (Sejarah sejak 1971, SNI, Distribusi & Top Brand): https://www.djabesmen.co.id/id/about
+- PT Djabesmen — Company Profile R2 (April 2026 — Plant Lemah Abang & Ngoro, SKU Djabes 6/11/14/Genteng/Nok, SNI 2050:2015, ISO 9001:2015, ISO 14001:2015, Top Brand 2015–2026): https://atmicikarang.ac.id/wp-content/uploads/2026/08/DJM-Company-Profile-20260402-Agung-Setya-Budi.pdf
 - ITB Career Center — Profil Korporat DBC Group (Visi, Misi, Nilai *Inspired to EXCEED*, Unit Bisnis): https://karir.itb.ac.id/company/302559
 - PT Royalboard Banguninti Granito (RB SHERA / DBC Group) — Budaya & Nilai Perusahaan: https://id.jobstreet.com/id/companies/rb-shera-168549951110470/culture
 - PT Superex Raya (Unit Bisnis DBC) — Tentang Kami: https://superex.co.id/about-us/
 - PT Depoguna Bangunan Online (DBO) — Solusi Digital Rantai Pasok Bahan Bangunan: https://dbo.id/homepage/
 - Informasi Program DBC Management Trainee 2027 (Jalur Supply Chain & Lokasi Penempatan): https://www.disnakerja.com/lowongan-kerja-dbc-group-djabesmen-co/
+
